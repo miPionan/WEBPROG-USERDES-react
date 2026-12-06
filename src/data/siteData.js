@@ -23,3 +23,12 @@ export const homeText = [
   "It features the Story, Individual Park Areas, The Characters, and Media containing music, sprites, and art that contributed to the world building and beauty of La Manchaland.",
   "All parts of the website contains spoilers before and after the Canto VII: The Dream Ending.",
 ];
+
+// Story
+export const storyText = [
+  "La Manchaland is an amusement park built and staffed entirely by Bloodfiends, specifically the Manchegan Bloodfiends, the Family of the First Kindred Don Quixote. Although it advertises itself to be \"a place of freedom to dream side-by-side with Bloodfiends\", at this point in time its staff are hostile to entering humans, attacking them and turning them into Bloodbags. Notably, all architecture in La Manchaland is composed of solidified human blood.",
+  "The amusement park was theorized by the P Corp. Archival Department to have been constructed over 200 years in the past, but have only been starting to manifest in October 984. As of the events of Canto VII: The Dream Ending, it is an Urban Nightmare-class phenomenon.",
+  "La Manchaland manifests once every day at around 1600 hours, during which time merry carnival music can be heard emanating from it. Music announcing closure will start playing 6 hours later, at 2200 hours, and the park disappears after a further 30 minutes. Individuals trapped within La Manchaland during closure will not be able to exit until its remanifestation the next day.",
+  "La Manchaland is divided into four areas: Pretty and Wonderful (Area 1), For Your Mental Health (Area 2), Eternal Carnival (Area 3), and an unlabelled Area 4 in the center of the amusement park.",
+  "Area 4, the Wheel of La Manchaland, is closed by a mechanism; a device is located in each of the other three areas, and must be activated to open the way to Area 4. Device activation progress resets after the park's disappearance, so all three devices have to be activated during one opening for Area 4 to be accessed.",
+];
