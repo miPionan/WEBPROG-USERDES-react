@@ -32,3 +32,77 @@ export const storyText = [
   "La Manchaland is divided into four areas: Pretty and Wonderful (Area 1), For Your Mental Health (Area 2), Eternal Carnival (Area 3), and an unlabelled Area 4 in the center of the amusement park.",
   "Area 4, the Wheel of La Manchaland, is closed by a mechanism; a device is located in each of the other three areas, and must be activated to open the way to Area 4. Device activation progress resets after the park's disappearance, so all three devices have to be activated during one opening for Area 4 to be accessed.",
 ];
+
+// Location boxes
+export const manchalandLocation = {
+  name: "La Manchaland",
+  accent: "#b92623",
+  rows: [["Status", "Destroyed"]],
+  nameColor: "#b92623",
+  cardColor: "#150d0d",
+  members: [
+    ["Don Quixote", "Founder"],
+    ["The Barber", "Area 1 Overseer"],
+    ["The Priest", "Area 2 Overseer"],
+    ["Dulcinea", "Area 3 Overseer"],
+    ["Sansón", "\"Guide\""],
+    ["Sancho", "Former Manager"],
+    ["Cassetti", "Former Area 3 Staff"],
+  ],
+};
+
+// Park areas
+export const areas = [
+  {
+    id: "1",
+    label: "Area 1",
+    location: {
+      name: "Pretty and Wonderful (Area 1)",
+      accent: "#b92623",
+      rows: [
+        ["Overseer", "The Barber"],
+        ["Color Scheme", "Red"],
+        ["Main Attraction", "Fantasy Blood-shooting"],
+      ],
+    },
+  },
+  {
+    id: "2",
+    label: "Area 2",
+    location: {
+      name: "For Your Mental Health (Area 2)",
+      accent: "#6f8fa6",
+      rows: [
+        ["Overseer", "The Priest"],
+        ["Color Scheme", "Blue-grey"],
+        ["Main Attraction", "The Haunted: Bloody Mary"],
+      ],
+    },
+  },
+  {
+    id: "3",
+    label: "Area 3",
+    location: {
+      name: "Eternal Carnival (Area 3)",
+      accent: "#a23fc4",
+      rows: [
+        ["Overseer", "Dulcinea"],
+        ["Color Scheme", "Purple"],
+        ["Notable", "Everlasting parade"],
+      ],
+    },
+  },
+  {
+    id: "4",
+    label: "Area 4",
+    location: {
+      name: "Area 4 (The Wheel of La Manchaland)",
+      accent: "#e6c200",
+      rows: [
+        ["Resident", "Don Quixote"],
+        ["Appearance", "Ferris wheel resembling a tattered windmill"],
+        ["Map Color", "Black silhouette framed in yellow"],
+      ],
+    },
+  },
+];
