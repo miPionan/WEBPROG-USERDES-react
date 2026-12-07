@@ -56,6 +56,7 @@ export const areas = [
   {
     id: "1",
     label: "Area 1",
+    image: "/img/Areas/area-1.png",
     location: {
       name: "Pretty and Wonderful (Area 1)",
       accent: "#b92623",
@@ -69,6 +70,7 @@ export const areas = [
   {
     id: "2",
     label: "Area 2",
+    image: "/img/Areas/area-2.png",
     location: {
       name: "For Your Mental Health (Area 2)",
       accent: "#6f8fa6",
@@ -82,6 +84,7 @@ export const areas = [
   {
     id: "3",
     label: "Area 3",
+    image: "/img/Areas/area-3.png",
     location: {
       name: "Eternal Carnival (Area 3)",
       accent: "#a23fc4",
@@ -95,6 +98,7 @@ export const areas = [
   {
     id: "4",
     label: "Area 4",
+    image: "/img/Areas/area-4.png",
     location: {
       name: "Area 4 (The Wheel of La Manchaland)",
       accent: "#e6c200",
@@ -107,9 +111,10 @@ export const areas = [
   },
 ];
 
-// Character infoboxes (2nd reference photo)
+// Character infoboxes
 export const characterInfo = {
-  "yi-sang": {
+  "yisang": {
+    image: "img/Character-poster/yisang-poster.png",
     color: "#d4e1e8",
     colorName: "Dreamy Gray",
     affiliation: [
@@ -130,17 +135,239 @@ export const characterInfo = {
     literarySource: "The Wings",
     voiceActor: "Min Seung-woo",
   },
-  "don-quixote": {
+  "faust": {
+    image: "img/Character-poster/faust-poster.jpg",
+    color: " #ffb1b4",
+    colorName: "Cerebral Pink",
+    affiliation: [
+      "Limbus Company"
+    ],
+    gender: "Female",
+    height: "174cm, 5'8\"",
+    birthday: "February 2nd",
+    relations: [
+      "LCB (Colleagues)",
+      "The Gesellschaft",
+      "Hohenheim (Colleague)",
+    ],
+    literarySource: "Faust",
+    voiceActor: "Park Ji-yoon",
+  },
+  "donquixote": {
+    image: "img/Character-poster/donquixote-poster.png",
     color: "#ffef23",
     colorName: "Oblivion Yellow",
     affiliation: ["Limbus Company", "La Manchaland (former)"],
     gender: "Female",
     height: "158cm, 5'2\"",
-    birthday: "March 3rd",
+    birthday: "March 3rd",                                                               
     district: "District 16, P Corp.",
     relations: ["LCB (Colleagues)", "Don Quixote (Father)", "La Manchaland (Family)"],
     literarySource: "The Ingenious Gentleman Don Quixote of La Mancha",
     voiceActor: "Kim Yee-lim",
+  },
+  "ryoshu": {
+    image: "img/Character-poster/ryoshu-poster.jpg",
+    color: " #cf0000",
+    colorName: "Smoky Scarlet",
+    affiliation: [
+      "Limbus Company",
+      "The House of Spiders (Former)",
+    ],
+    gender: "Female",
+    height: "172cm, 5'8\"",
+    birthday: "April 4th, 957",
+    district: "None (The House of Spiders)",
+    relations: [
+      "LCB (Colleagues)",
+      "Araya (Daughter)",
+      "Nursefathers (Parents, mentors)",
+    ],
+    literarySource: "Hell Screen",
+    voiceActor: "Yi Sae-ah",
+  },
+  "meursault": {
+    image: "img/Character-poster/meursault-poster.jpg",
+    color: "  #293b95",
+    colorName: "Decay Blue",
+    affiliation: [
+      "Limbus Company",
+      "N Corp. (Grand Magasin Sisyphe; Former)"
+    ],
+    gender: "Male",
+    height: "188cm, 6'2\"",
+    birthday: "May 5th",
+    district: "District 14, N Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Unnamed mother",
+      "Unnamed father",
+      "Jeanne (Ex-lover)",
+    ],
+    literarySource: "The Stranger",
+    voiceActor: "Kwon Sung-hyuk",
+  },
+  "honglu": {
+    image: "img/Character-poster/honglu-poster.jpg",
+    color: "#5bffde",
+    colorName: "Naive Cyan",
+    affiliation: [
+      "Limbus Company",
+      "H Corp.",
+      "Daguanyuan",
+    ],
+    gender: "Male",
+    height: "178cm, 5'10\"",
+    birthday: "June 6th",
+    district: "District 8, H Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Jia Family",
+      "Xiren (Maidservant)",
+      "Lin Daiyu (Childhood friend)",
+      "Xue Baochai (Ex-betrothed)",
+    ],
+    literarySource: "Dream of the Red Chamber",
+    voiceActor: "Kim Sin-woo",
+  },
+  "heathcliff": {
+    image: "img/Character-poster/heathcliff-poster.jpg",
+    color: "#4e3076",
+    colorName: "Furious Violet",
+    affiliation: [
+      "Limbus Company",
+      "Wuthering Heights (Former)",
+      "Dead Rabbits (Former)",
+    ],
+    gender: "Male",
+    height: "180cm, 5'11\"",
+    birthday: "July 7th",
+    district: "District 20, T Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Catherine (Lover)",
+      "Nelly (Former caretaker)",
+      "Mr. Earnshaw (Guardian)",
+      "Hindley (Former housemate)",
+      "Matthew (Former boss)",
+    ],
+    literarySource: "Wuthering Heights",
+    voiceActor: "Hong Seung-hyo",
+  },
+  "ishmael": {
+    image: "img/Character-poster/ishmael-poster.jpg",
+    color: "#ff9500",
+    colorName: "Isolate Orange",
+    affiliation: [
+      "Limbus Company",
+      "The Pequod (Former)",
+    ],
+    gender: "Female",
+    height: "171cm, 5'7\"",
+    birthday: "August 8th",
+    district: "District 21, U Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Ahab (Former Captain)",
+      "The Pequod",
+    ],
+    literarySource: "Moby-Dick; or, The Whale",
+    voiceActor: "Jang Ye-na",
+  },
+  "rodion": {
+    image: "img/Character-poster/rodion-poster.jpg",
+    color: "#820000",
+    colorName: "Lusty Burgundy",
+    affiliation: [
+      "Limbus Company",
+      "Yurodiviye (Former)",
+    ],
+    gender: "Female",
+    height: "183cm, 6'0\"",
+    birthday: "September 9th",
+    district: "District 25, Y Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Sonya (Old friend, former comrade)",
+    ],
+    literarySource: "Crime and Punishment",
+    voiceActor: "Yoon A-young",
+  },
+  "sinclair": {
+    image: "img/Character-poster/sinclair-poster.jpg",
+    color: "#8b9c15",
+    colorName: "Immature Green",
+    affiliation: [
+      "Limbus Company",
+    ],
+    gender: "Male",
+    height: "163 cm, 5'4\"",
+    birthday: "November 11th",
+    district: "District 11, K Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Sinclair's Family",
+      "Demian (Friend, former schoolmate)",
+      "Kromer (Former classmate)",
+      "Jia Xichun (Bestie)",
+    ],
+    literarySource: "Demian: The Story of Emil Sinclair's Youth",
+    voiceActor: "Kim Da-ol",
+  },
+  "outis": {
+    image: "img/Character-poster/outis-poster.png",
+    color: " #325339",
+    colorName: "Militant Olive",
+    affiliation: [
+      "Limbus Company",
+    ],
+    gender: "Female",
+    height: "175cm, 5'9\"",
+    birthday: "December 12th",
+    relations: [
+      "LCB (Colleagues)",
+    ],
+    literarySource: "(The) Odyssey",
+    voiceActor: "Kim Bo-na",
+  },
+   "gregor": {
+    image: "img/Character-poster/gregor-poster.png",
+    color: "#69350b",
+    colorName: "Verminous Brown",
+    affiliation: [
+      "Limbus Company",
+      "Old G Corp. (Former)",
+    ],
+    gender: "Male",
+    height: "167cm, 5'6\"",
+    birthday: "February 29th",
+    district: "District 7, Old G Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "Hermann (Mother)",
+      "Younger Sister",
+    ],
+    literarySource: "The Metamorphosis",
+    voiceActor: "Choi Han",
+  },
+  "kindred": {
+    image: "img/Character-poster/present-kindreed-sprite.png",
+    occupation: [
+      "La Manchaland",
+    ],
+    affiliation: [
+      "La Manchaland",
+    ],
+    gender: "Male",
+    relations: [
+      "Sancho (Kindred)",
+      "La Manchaland",
+      "Bari (Close friend)",
+      "Cassetti (Child)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Deceased",
+    voiceActor: "Ryu Seung Gon",
   },
 };
 

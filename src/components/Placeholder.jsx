@@ -1,4 +1,8 @@
-export default function Placeholder({ text, className = "" }) {
+export default function Placeholder({ text, src, className = "" }) {
+  if (src) {
+    return <img src={src} alt={text} className={"object-cover " + className} />;
+  }
+
   return (
     <div
       className={

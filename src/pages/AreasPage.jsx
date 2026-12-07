@@ -10,7 +10,11 @@ export default function AreasPage({ onOpen }) {
           onClick={() => onOpen({ label: area.label, view: "area", id: area.id })}
           className="text-left group"
         >
-          <Placeholder text={area.label + " image"} className="w-full h-48 rounded-2xl group-hover:brightness-125" />
+          <Placeholder
+            text={area.label + " image"}
+            src={area.image}
+            className="w-full h-48 rounded-2xl group-hover:brightness-125"
+          />
           <span className="inline-block bg-cream text-black font-display text-xl rounded-full px-5 py-1 mt-2 group-hover:underline">
             {area.label}
           </span>
