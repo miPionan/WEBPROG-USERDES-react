@@ -160,7 +160,7 @@ export const characterInfo = {
     affiliation: ["Limbus Company", "La Manchaland (former)"],
     gender: "Female",
     height: "158cm, 5'2\"",
-    birthday: "March 3rd",                                                               
+    birthday: "March 3rd",
     district: "District 16, P Corp.",
     relations: ["LCB (Colleagues)", "Don Quixote (Father)", "La Manchaland (Family)"],
     literarySource: "The Ingenious Gentleman Don Quixote of La Mancha",

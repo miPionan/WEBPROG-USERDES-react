@@ -1,7 +1,7 @@
 // AUTO-GENERATED from USERDES_REF.pdf text. Edit freely.
 export const characters = [
   {
-    "id": "yi-sang",
+    "id": "yisang",
     "name": "Yi Sang",
     "group": "sinner",
     "paragraphs": [
@@ -63,7 +63,7 @@ export const characters = [
     ]
   },
   {
-    "id": "don-quixote",
+    "id": "donquixote",
     "name": "Don Quixote",
     "group": "sinner",
     "paragraphs": [
