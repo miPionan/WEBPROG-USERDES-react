@@ -369,6 +369,94 @@ export const characterInfo = {
     status: "Deceased",
     voiceActor: "Ryu Seung Gon",
   },
+  "dulcinea": {
+    image: "img/Character-poster/dulcinea-sprite.png",
+    occupation: [
+      "La Manchaland Overseeer",
+    ],
+    affiliation: [
+      "La Manchaland",
+    ],
+    gender: "Female",
+    relations: [
+      "Don Quixote (Father)",
+      "Sancho (Kindred)",
+      "The Barber (Kindred)",
+      "The Priest (Kindred)",
+      "Cassetti (Former parade partner)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Deceased",
+    voiceActor: "Bang Yeon Ji",
+  },
+  "barber": {
+    image: "img/Character-poster/barber-sprite.png",
+    occupation: [
+      "La Manchaland Overseeer",
+    ],
+    affiliation: [
+      "La Manchaland",
+    ],
+    gender: "Female",
+    relations: [
+      "Don Quixote (Father)",
+      "Dulcinea (Family)",
+      "Sancho (Family)",
+      "The Priest (Family)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Deceased",
+    voiceActor: "Bang Yeon Ji",
+  },
+  "priest": {
+    image: "img/Character-poster/priest-sprite.png",
+    occupation: [
+      "La Manchaland Overseeer",
+    ],
+    affiliation: [
+      "La Manchaland",
+    ],
+    gender: "Male",
+    relations: [
+      "Don Quixote (Father)",
+      "Dulcinea (Family)",
+      "Sancho (Family)",
+      "The Barber (Family)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Deceased",
+    voiceActor: "Ryu Seung Gon",
+  },
+  "bari": {
+    image: "img/Character-poster/bari-sprite.png",
+    occupation: [
+      "Fixer",
+    ],
+    gender: "Female",
+    relations: [
+      "Don Quixote (Close friend)",
+      "Sancho (Companion)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Unknown, likely alive",
+    voiceActor: "Lee Bo-hee",
+  },
+  "sanson": {
+    image: "img/Character-poster/sanson-sprite.png",
+    affiliation: [
+      "Those who will be sovereigns of a Star",
+      "La Manchaland (Former)",
+    ],
+    gender: "Male",
+    relations: [
+      "Demian (Associate)",
+      "Rim (Associate)",
+      "Don Quixote (Subject of interest)",
+    ],
+    firstAppearance: "Canto VII: The Dream Ending",
+    status: "Alive",
+    voiceActor: "Kim Young Sun",
+  },
 };
 
 // Audio

@@ -4,6 +4,7 @@ export const characters = [
     "id": "yisang",
     "name": "Yi Sang",
     "group": "sinner",
+    "icon": "img/Character-icons/yisang-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -39,6 +40,7 @@ export const characters = [
     "id": "faust",
     "name": "Faust",
     "group": "sinner",
+    "icon": "img/Character-icons/faust-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -66,6 +68,7 @@ export const characters = [
     "id": "donquixote",
     "name": "Don Quixote",
     "group": "sinner",
+    "icon": "img/Character-icons/donquixote-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -117,6 +120,7 @@ export const characters = [
     "id": "ryoshu",
     "name": "Ryōshū",
     "group": "sinner",
+    "icon": "img/Character-icons/ryoshu-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -156,6 +160,7 @@ export const characters = [
     "id": "meursault",
     "name": "Meursault",
     "group": "sinner",
+    "icon": "img/Character-icons/meursault-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -184,9 +189,10 @@ export const characters = [
     ]
   },
   {
-    "id": "hong-lu",
+    "id": "honglu",
     "name": "Hong Lu",
     "group": "sinner",
+    "icon": "img/Character-icons/honglu-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -222,6 +228,7 @@ export const characters = [
     "id": "heathcliff",
     "name": "Heathcliff",
     "group": "sinner",
+    "icon": "img/Character-icons/heathcliff-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -265,6 +272,7 @@ export const characters = [
     "id": "ishmael",
     "name": "Ishmael",
     "group": "sinner",
+    "icon": "img/Character-icons/ishmael-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -300,6 +308,7 @@ export const characters = [
     "id": "rodion",
     "name": "Rodion",
     "group": "sinner",
+    "icon": "img/Character-icons/rodion-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -335,6 +344,7 @@ export const characters = [
     "id": "sinclair",
     "name": "Sinclair",
     "group": "sinner",
+    "icon": "img/Character-icons/sinclair-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -366,6 +376,7 @@ export const characters = [
     "id": "outis",
     "name": "Outis",
     "group": "sinner",
+    "icon": "img/Character-icons/outis-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -405,6 +416,7 @@ export const characters = [
     "id": "gregor",
     "name": "Gregor",
     "group": "sinner",
+    "icon": "img/Character-icons/gregor-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -437,9 +449,10 @@ export const characters = [
     ]
   },
   {
-    "id": "don-quixote-founder",
+    "id": "kindred",
     "name": "Don Quixote",
     "group": "cast",
+    "icon": "img/Character-icons/kindred-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -523,6 +536,7 @@ export const characters = [
     "id": "dulcinea",
     "name": "Dulcinea",
     "group": "cast",
+    "icon": "img/Character-icons/dulcinea-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -563,9 +577,10 @@ export const characters = [
     ]
   },
   {
-    "id": "the-barber",
+    "id": "barber",
     "name": "The Barber",
     "group": "cast",
+    "icon": "img/Character-icons/barber-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -606,9 +621,10 @@ export const characters = [
     ]
   },
   {
-    "id": "the-priest",
+    "id": "priest",
     "name": "The Priest",
     "group": "cast",
+    "icon": "img/Character-icons/priest-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -656,6 +672,7 @@ export const characters = [
     "id": "bari",
     "name": "Bari",
     "group": "cast",
+    "icon": "img/Character-icons/bari-icon.png",
     "paragraphs": [
       {
         "type": "p",
@@ -699,6 +716,7 @@ export const characters = [
     "id": "sanson",
     "name": "Sansón",
     "group": "cast",
+    "icon": "img/Character-icons/sanson-icon.png",
     "paragraphs": [
       {
         "type": "p",
