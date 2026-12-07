@@ -2,7 +2,6 @@ import { useState } from "react";
 import Header from "./components/Header.jsx";
 import Breadcrumb from "./components/Breadcrumb.jsx";
 import BackButton from "./components/BackButton.jsx";
-import SettingsPanel from "./components/SettingsPanel.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import StoryPage from "./pages/StoryPage.jsx";
 import DungeonPage from "./pages/DungeonPage.jsx";
@@ -106,13 +105,6 @@ export default function App() {
       </div>
 
       <BackButton onBack={goBack} disabled={history.length === 0} />
-      <SettingsPanel
-        frameAlpha={frameAlpha}
-        setFrameAlpha={setFrameAlpha}
-        panelAlpha={panelAlpha}
-        setPanelAlpha={setPanelAlpha}
-        setBgImage={setBgImage}
-      />
     </div>
   );
 }
