@@ -106,3 +106,99 @@ export const areas = [
     },
   },
 ];
+
+// Character infoboxes (2nd reference photo)
+export const characterInfo = {
+  "yi-sang": {
+    color: "#d4e1e8",
+    colorName: "Dreamy Gray",
+    affiliation: [
+      "Limbus Company",
+      "League of Nine Littérateurs (Former)",
+      "New League of Nine Littérateurs (Former)",
+      "S Corp.'s Pi Circle (Former)",
+    ],
+    gender: "Male",
+    height: "175cm, 5'9\"",
+    birthday: "January 1st",
+    district: "District 19, S Corp.",
+    relations: [
+      "LCB (Colleagues)",
+      "League of Nine (Former Compatriots)",
+      "Sang Yi (Mirror Self)",
+    ],
+    literarySource: "The Wings",
+    voiceActor: "Min Seung-woo",
+  },
+  "don-quixote": {
+    color: "#ffef23",
+    colorName: "Oblivion Yellow",
+    affiliation: ["Limbus Company", "La Manchaland (former)"],
+    gender: "Female",
+    height: "158cm, 5'2\"",
+    birthday: "March 3rd",
+    district: "District 16, P Corp.",
+    relations: ["LCB (Colleagues)", "Don Quixote (Father)", "La Manchaland (Family)"],
+    literarySource: "The Ingenious Gentleman Don Quixote of La Mancha",
+    voiceActor: "Kim Yee-lim",
+  },
+};
+
+// Audio
+export const audioSections = [
+  {
+    title: "Main Songs",
+    songs: [
+      {
+        name: "Hero",
+        url: "#",
+        cover: "Hero cover image",
+        description:
+          "Main Theme Song and Track that plays in the background during the final boss of Canto VII: The Dream Ending. A song by Mili.",
+      },
+      {
+        name: "Pass On",
+        url: "#",
+        cover: "Pass On cover image",
+        description: "The End Credit Song of Canto VII: The Dream Ending sung by Don Quixote.",
+      },
+    ],
+  },
+  {
+    title: "Boss Themes",
+    songs: [
+      { name: "Boss 1 Battle", url: "#", description: "Boss Battle Music that plays at the Background when fighting the first boss: The Barber." },
+      { name: "Boss 2 Battle", url: "#", description: "Boss Battle Music that plays at the Background when fighting the second boss: Dulcinea." },
+      { name: "Boss 3 Battle", url: "#", description: "Boss Battle Music that plays at the Background when fighting the third and trio boss: The Barber, The Priest, and Dulcinea." },
+      { name: "Boss 4 Battle", url: "#", description: "Boss Battle Music that plays at the Background when fighting the fourth boss: Sancho." },
+    ],
+  },
+  {
+    title: "Battle Themes",
+    songs: ["A1", "A2", "B", "C", "D", "E1", "E2", "F1", "F2", "G1", "G2"].map((code) => ({
+      name: "Battle Theme " + code,
+      url: "#",
+      description: "",
+    })),
+  },
+];
+
+// Media cards
+export const mediaCards = [
+  { item: navItems.audio, title: "Audio", text: "Listen to the Main Theme Songs, Boss Theme, and Battle Themes that enhanced the Canto VII: The Dream Ending experience." },
+  { item: navItems.sprites, title: "Character Sprites", text: "Look at the individual Character Sprites that was featured in Canto VII: The Dream Ending." },
+  { item: navItems.art, title: "Environmental Art", text: "Look at the beauty of the Environmental Art of Canto VII: The Dream Ending." },
+];
+
+// Environmental art categories
+export const artCategories = [
+  { id: "district-16", title: "District 16", count: 6 },
+  { id: "makeshift-tent", title: "Makeshift Tent", count: 2 },
+  { id: "general", title: "General La Manchaland", count: 5 },
+  { id: "area-1", title: "La Manchaland Area 1", count: 9 },
+  { id: "area-2", title: "La Manchaland Area 2", count: 4 },
+  { id: "area-3", title: "La Manchaland Area 3", count: 4 },
+  { id: "play-sets", title: "Play Sets", count: 12 },
+  { id: "places-of-the-past", title: "Places of the Past", count: 7 },
+  { id: "fathoms", title: "Fathoms of the Ego", count: 11 },
+];
