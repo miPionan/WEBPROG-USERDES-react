@@ -14,7 +14,7 @@ export default function DungeonPage() {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-        <Placeholder text="Dungeon map image" className="rounded-2xl min-h-64" />
+        <Placeholder text="Dungeon map image" src="img/Story/dungeon-img.png" className="rounded-2xl min-h-64" />
       </div>
     </div>
   );

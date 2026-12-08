@@ -14,7 +14,11 @@ export default function AreaPage({ id }) {
 
       <div className="grid md:grid-cols-[1fr_280px] gap-6 mt-4">
         <div>
-          <Placeholder text={area.label + " banner image"} className="w-full h-40 rounded-2xl mb-4" />
+          <Placeholder
+            text={area.label + " banner image"}
+            src={area.image}
+            className="w-full h-40 rounded-2xl mb-4"
+          />
           <div className="panel rounded-2xl p-5 font-body text-black">
             <p>{areaText[id]}</p>
           </div>

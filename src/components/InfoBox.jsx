@@ -31,7 +31,7 @@ export default function InfoBox({ name, info = {}, designation }) {
         {name}
       </h2>
 
-      <Placeholder text={name + " — character picture"} className="w-full h-72 rounded-none" />
+      <Placeholder text={name + " — character picture"} src={info.image} className="w-full h-auto" />
 
       <Row label="Color">
         {info.color && (

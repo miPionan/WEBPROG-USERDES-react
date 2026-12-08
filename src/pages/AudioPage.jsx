@@ -1,5 +1,11 @@
-import Placeholder from "../components/Placeholder.jsx";
 import { audioSections } from "../data/siteData.js";
+
+const IMG = "/img";
+
+const audioCovers = {
+  "Hero": IMG + "/Audio/hero-icon.png",
+  "Pass On": IMG + "/Audio/pass-on-icon.png",
+};
 
 export default function AudioPage() {
   return (
@@ -25,7 +31,15 @@ export default function AudioPage() {
                     Youtube Link - {song.name}
                   </a>
                 </div>
-                {song.cover && <Placeholder text={song.cover} className="w-28 h-28 rounded-full" />}
+
+                {audioCovers[song.name] && (
+                  <img
+                    src={audioCovers[song.name]}
+                    alt={song.name + " cover"}
+                    draggable="false"
+                    className="w-28 h-28 rounded-full object-cover"
+                  />
+                )}
               </div>
             ))}
           </div>

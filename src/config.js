@@ -1,1 +1,1 @@
-export const BACKGROUND_IMAGE = "";
+export const BACKGROUND_IMAGE = "/img/Misc/bg.png";

@@ -1,5 +1,3 @@
-import Placeholder from "./Placeholder.jsx";
-
 export default function LocationBox({ location }) {
   const { name, accent, rows, members, nameColor, cardColor } = location;
 
@@ -8,8 +6,6 @@ export default function LocationBox({ location }) {
       <h2 className="text-center font-display text-xl py-2" style={{ color: accent }}>
         {name}
       </h2>
-
-      <Placeholder text={name + " — picture"} className="w-full h-40 rounded-none" />
 
       <h3 className="text-center font-display text-lg py-1 text-white" style={{ backgroundColor: accent }}>
         General Information

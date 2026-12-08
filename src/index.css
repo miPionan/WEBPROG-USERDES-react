@@ -7,15 +7,25 @@
   --color-cream: #f8efe0;
 }
 
+@layer base {
+  html,
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("/img/Misc/bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+}
+
 .frame {
+  --frame-alpha: 0.50;
   background-color: rgba(102, 25, 35, var(--frame-alpha, 1));
 }
 .panel {
   background-color: rgba(217, 217, 217, var(--panel-alpha, 1));
-}
-
-body {
-  margin: 0;
 }
 
 .no-scrollbar {

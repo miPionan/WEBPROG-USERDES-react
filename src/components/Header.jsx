@@ -17,7 +17,7 @@ export default function Header({ currentLabel, isHome, items, onHome, onOpen }) 
     <header className="border-b border-neutral-300 pb-4">
       <div className="flex items-center gap-4">
         <button onClick={onHome} aria-label="Go to home page" title="Home" className="shrink-0">
-          <Placeholder text="LOGO" className="w-14 h-16 rounded" />
+          <Placeholder text="LOGO" src="img/Misc/lcb-logo.png" className="w-14 h-16 rounded" />
         </button>
 
         {/* Mobile menu toggle */}
