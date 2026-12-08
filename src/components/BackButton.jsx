@@ -5,12 +5,9 @@ export default function BackButton({ onBack, disabled }) {
       disabled={disabled}
       aria-label="Go back"
       title="Back"
-      className="fixed bottom-4 left-4 z-20 w-16 h-16 rounded-full bg-yellow-300 border-2 border-black
-                 flex flex-col items-center justify-center text-black font-display shadow-lg
-                 hover:brightness-95 disabled:opacity-40 disabled:cursor-not-allowed"
+      className="fixed bottom-4 left-4 z-20 hover:scale-110 transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:scale-100"
     >
-      <span className="text-2xl leading-none">🐴</span>
-      <span className="text-xs">Back</span>
+      <img src="/img/Misc/back-button.png" alt="Back" draggable="false" className="w-14 drop-shadow-lg" />
     </button>
   );
 }
